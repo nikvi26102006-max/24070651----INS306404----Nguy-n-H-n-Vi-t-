@@ -4,4 +4,7 @@ Homework7 https://www.youtube.com/watch?v=Cosi0QC9bpU&list=PLZBnFv4GnqcM&index=3
 Homework9 https://www.youtube.com/watch?v=EBELVYQqtA8&list=PLZBnFv4GnqcM&index=4
 Homework10 https://www.youtube.com/watch?v=zxayxNMVIqo&list=PLZBnFv4GnqcM&index=5
 Homework11 https://www.youtube.com/watch?v=P39efQm25VE
-Homework12 https://www.youtube.com/watch?v=5kcFc_Gula4
+Homework12 https://www.youtube.com/watch?v=p_daeudTOGw&list=PLZBnFv4GnqcM&index=9
+Homework13 https://www.youtube.com/watch?v=OOrwdIvcKs8&list=PLZBnFv4GnqcM&index=6
+Homework14 https://www.youtube.com/watch?v=xdhFyxhc-ps&list=PLZBnFv4GnqcM&index=8
+Homework15 https://www.youtube.com/watch?v=YJulNmQIjo4&list=PLZBnFv4GnqcM&index=7
