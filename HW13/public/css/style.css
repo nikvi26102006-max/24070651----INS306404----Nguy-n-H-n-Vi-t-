@@ -1,0 +1,190 @@
+/* Name: Nguyen Han Viet | Student ID: 24070651 | Assignment: Homework 12 - Product Management System | Date: 2026-12-13 */
+
+:root {
+    --app-bg: #f4f6f9;
+    --app-surface: #ffffff;
+    --app-border: #e2e8f0;
+    --app-accent: #2563eb;
+    --app-muted: #64748b;
+}
+
+body {
+    background-color: var(--app-bg);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #1e293b;
+}
+
+main.app-main {
+    flex: 1;
+}
+
+/* Navbar */
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.01em;
+}
+
+.brand-pill {
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #e0e7ff;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    margin-left: 0.45rem;
+    vertical-align: middle;
+}
+
+/* Cards & Tables */
+.card-clean {
+    background: var(--app-surface);
+    border: 1px solid var(--app-border);
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.product-table thead th {
+    background-color: #f8fafc;
+    color: #475569;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 2px solid var(--app-border);
+    white-space: nowrap;
+}
+
+.product-table tbody td {
+    vertical-align: middle;
+}
+
+/* Product Thumbnails & Placeholders */
+.product-thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    border: 1px solid var(--app-border);
+    background-color: #f8fafc;
+    display: block;
+}
+
+.product-thumb-placeholder {
+    width: 60px;
+    height: 60px;
+    border-radius: 0.5rem;
+    border: 1px dashed #cbd5e1;
+    background-color: #f8fafc;
+    color: #94a3b8;
+    font-size: 0.68rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.15;
+    padding: 4px;
+}
+
+.product-preview-img {
+    max-width: 220px;
+    max-height: 180px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    border: 1px solid var(--app-border);
+}
+
+.product-detail-img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: contain;
+    border-radius: 0.6rem;
+    border: 1px solid var(--app-border);
+    background-color: #f8fafc;
+}
+
+.product-detail-placeholder {
+    width: 100%;
+    min-height: 240px;
+    border-radius: 0.6rem;
+    border: 2px dashed #cbd5e1;
+    background-color: #f8fafc;
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.product-name-link {
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.product-name-link:hover {
+    color: var(--app-accent);
+    text-decoration: underline;
+}
+
+.product-desc-clamp {
+    font-size: 0.84rem;
+    color: var(--app-muted);
+    max-width: 320px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.price-cell {
+    font-weight: 700;
+    color: #0f766e;
+    white-space: nowrap;
+}
+
+.badge-category {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-weight: 600;
+}
+
+.badge-uncategorized {
+    background-color: #f1f5f9;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Error Card */
+.error-code {
+    font-size: 3.25rem;
+    font-weight: 800;
+    color: var(--app-accent);
+    line-height: 1;
+}
+
+/* Footer */
+.app-footer {
+    background: var(--app-surface);
+    border-top: 1px solid var(--app-border);
+    color: var(--app-muted);
+    font-size: 0.875rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 767.98px) {
+    .product-desc-clamp {
+        max-width: 180px;
+    }
+
+    .action-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem;
+        justify-content: flex-end;
+    }
+}
